@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avfd"
+version = "0.1.0"
+description = "Detecting AI-generated and manipulated video with transformer, spectral and temporal evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Himani Sharma"}]
+dependencies = ["numpy", "opencv-python-headless", "torch", "transformers", "scikit-learn", "joblib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+avfd = "avfd.cli:main"
+
+[tool.setuptools]
+packages = ["avfd"]
